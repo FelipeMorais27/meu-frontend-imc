@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de IMC Profissional</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <main class="calculator-box">
+            <header>
+                <div class="icon-header"><i class="fa-solid fa-heart-pulse"></i></div>
+                <h1>Calculadora de IMC</h1>
+                <p>Análise profissional e segura.</p>
+            </header>
+
+            <form id="imc-form">
+                <div class="input-group">
+                    <label for="weight">Peso (kg)</label>
+                    <div class="input-field">
+                        <i class="fa-solid fa-weight-scale"></i>
+                        <input type="number" id="weight" step="0.1" placeholder="Ex: 75.5" required>
+                    </div>
+                </div>
+                <div class="input-group">
+                    <label for="height">Altura (m)</label>
+                    <div class="input-field">
+                        <i class="fa-solid fa-ruler-vertical"></i>
+                        <input type="number" id="height" step="0.01" placeholder="Ex: 1.75" required>
+                    </div>
+                </div>
+                <button type="submit" id="calculate-btn">Calcular IMC <i class="fa-solid fa-arrow-right"></i></button>
+            </form>
+
+            <section id="result-container" class="hidden">
+                <hr>
+                <h2>Seu Resultado</h2>
+                <div id="imc-value-box">
+                    <span id="imc-number">00.0</span>
+                    <span id="imc-status">--</span>
+                </div>
+                <p id="imc-description"></p>
+                <button id="clear-btn"><i class="fa-solid fa-rotate-left"></i> Calcular Novamente</button>
+            </section>
+        </main>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
