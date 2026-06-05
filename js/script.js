@@ -8,9 +8,9 @@ document.getElementById('imc-form').addEventListener('submit', async function(ev
 
     const payload = { weight, height };
 
-    try {
-        // ⚠️ FIQUE ATENTO: Substitua pela URL gerada pelo Railway quando fizer o deploy lá!
-        const response = await fetch('meu-backend-imc-production.up.railway.app', {
+   try {
+        // ✅ CORRIGIDO: Protocolo adicionado e rota da API incluída no final
+        const response = await fetch('https://meu-backend-imc-production.up.railway.app/api/imc/calculate', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify(payload)
